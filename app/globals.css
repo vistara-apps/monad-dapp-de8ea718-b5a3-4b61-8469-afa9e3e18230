@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 240 10% 4%;
+  --surface: 240 10% 8%;
+  --text-light: 0 0% 90%;
+  --text-dark: 0 0% 20%;
+  --accent: 140 70% 55%;
+  --primary: 200 85% 60%;
+  --green-up: 140 70% 45%;
+  --red-down: 350 70% 45%;
+}
+
+body {
+  background-color: hsl(var(--bg));
+  color: hsl(var(--text-light));
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
